@@ -36,12 +36,13 @@ lerna-debug.log*
 !.vscode/extensions.json
 
 # dotenv environment variable files
-.env
-.env.docker
-.env.development.local
-.env.test.local
-.env.production.local
-.env.local
+# 实际代码不会使用generated目录，所以需要忽略
+#.env
+#.env.docker
+#.env.development.local
+#.env.test.local
+#.env.production.local
+#.env.local
 
 # temp directory
 .temp
@@ -56,4 +57,5 @@ pids
 # Diagnostic reports (https://nodejs.org/api/report.html)
 report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
 
-/generated/prisma
+# 实际代码不会使用generated目录，所以需要忽略
+# /generated/prisma
