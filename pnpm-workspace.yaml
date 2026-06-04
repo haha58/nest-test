@@ -1,0 +1,7 @@
+allowBuilds:
+  '@nestjs/core': false
+  '@prisma/engines': set this to true or false
+  '@scarf/scarf': false
+  bcrypt: false
+  prisma: set this to true or false
+  unrs-resolver: set this to true or false
